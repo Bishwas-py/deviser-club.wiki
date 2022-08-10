@@ -17,3 +17,6 @@
 :yellow_square: A full grown smoother text editor (currently we're using `TipTap` with Stimulus
 
 :white_large_square: Allowing users to chat with each other
+
+
+> These are some of are future plans, green check mark symbolized done, and white symbolized not done. And yellow symbolized partially done
