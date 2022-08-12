@@ -1,22 +1,19 @@
-:heavy_check_mark: Adding Emailing Service
+- [ ] Adding Emailing Service
 
-:heavy_check_mark: Live Commenting on Quick Tweets and Posts
+- [ ]  Live Commenting on Quick Tweets and Posts
 
-:white_large_square: Adding Search Feature
+- [ ] Adding Search Feature
 
-:heavy_check_mark: Global side bar with latest post, quick tweets and comments 
+- [ ] Global side bar with the latest post, quick tweets and comments 
 
-:heavy_check_mark: Automatic Dark mode theme
+- [ ] Automatic Dark mode theme
 
-:white_large_square: Manual Dark mode switch button
+- [ ] Manual Dark mode switch button
 
-:white_large_square: Setting up Docker
+- [ ] Setting up Docker
 
-:white_large_square: Adding In-App Notification Function
+- [ ] Adding In-App Notification Function
 
-:yellow_square: A full grown smoother text editor (currently we're using `TipTap` with Stimulus
+- [ ] A full-grown smoother text editor (currently we're using `TipTap` with Stimulus
 
-:white_large_square: Allowing users to chat with each other
-
-
-> These are some of are future plans, green check mark symbolized done, and white symbolized not done. And yellow symbolized partially done
+- [ ] Allowing users to chat with each other
