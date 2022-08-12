@@ -1,12 +1,12 @@
-- [ ] Adding Emailing Service
+- [x] Adding Emailing Service
 
-- [ ]  Live Commenting on Quick Tweets and Posts
+- [x]  Live Commenting on Quick Tweets and Posts
 
 - [ ] Adding Search Feature
 
-- [ ] Global side bar with the latest post, quick tweets and comments 
+- [x] Global side bar with the latest post, quick tweets and comments 
 
-- [ ] Automatic Dark mode theme
+- [x] Automatic Dark mode theme
 
 - [ ] Manual Dark mode switch button
 
